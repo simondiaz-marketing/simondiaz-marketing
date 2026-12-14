@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Simón Díaz 👋
 
-<!--
-**simondiaz-marketing/simondiaz-marketing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Community manager y creador de contenido sobre marketing digital, IA y
+herramientas para creadores y profesionales. Estudio el Profesorado en TIC
+en Posadas, Misiones.
 
-Here are some ideas to get you started:
+[![YouTube](https://img.shields.io/badge/YouTube-@simondiaz.marketingdigital-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@simondiaz.marketingdigital)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En mi canal
+Videos prácticos sobre Canva, inteligencia artificial, productividad y
+herramientas digitales, y guías para no programadores (Git, GitHub, MCP).
+Acá dejo el código y los recursos que acompañan los videos.
+
+## Recursos de los videos
+- [Guía de Search Console](https://simondiaz-marketing.github.io/guia-search-console/)
+- [Guía de MCP](https://github.com/simondiaz-marketing/guia-mcp)
+
+## Otros proyectos
+- [Carreras Tech Misiones](https://carreras-tech-misiones.vercel.app): catálogo de carreras de tecnología en Misiones.
+- [Jugar la Partida](https://jugar-la-partida-tic.vercel.app): recurso interactivo de ajedrez.
+
+## Contacto
+🌐 [Portafolio](https://simondiaz.vercel.app) · 📸 [@simondiaz.marketingdigital](https://instagram.com/simondiaz.marketingdigital)
