@@ -1,19 +1,17 @@
 <div align="center">
 
-<img src="./assets/github-banner.png" alt="Banner con fondo tecnológico oscuro, circuitos y acentos violetas" width="100%" />
+<img src="./assets/github-banner.png" alt="Inteligencia artificial, herramientas digitales, ofimática y educación" width="100%" />
 
 # Simón Díaz
 
-**Tecnología · Inteligencia artificial · Marketing digital**
+**Creador de contenido sobre tecnología, inteligencia artificial y herramientas digitales.**
 
 Posadas, Misiones, Argentina 🇦🇷
 
-<br/>
-
-[![YouTube](https://img.shields.io/badge/YouTube-simondiaz.marketingdigital-FF0033?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@simondiaz.marketingdigital)
-[![Instagram](https://img.shields.io/badge/Instagram-simondiaz.marketingdigital-C13584?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/simondiaz.marketingdigital)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-simondiaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/simondiaz)
-[![Portfolio](https://img.shields.io/badge/Portfolio-simondiaz--marketing.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://simondiaz-marketing.vercel.app/)
+[YouTube](https://youtube.com/@simondiaz.marketingdigital) ·
+[Instagram](https://instagram.com/simondiaz.marketing) ·
+[Portfolio](https://simondiaz-marketing.vercel.app/) ·
+[Contacto](mailto:simondiaz.contacto@gmail.com)
 
 </div>
 
@@ -21,75 +19,88 @@ Posadas, Misiones, Argentina 🇦🇷
 
 ## Sobre mí
 
-Actualmente curso el **Profesorado de Educación Secundaria en TIC en ISARM**. En paralelo, trabajo en proyectos que conectan tecnología, educación, creación de contenido e inteligencia artificial.
+Creo contenido y recursos para acercar la tecnología, la inteligencia artificial y las herramientas digitales a más personas. Comparto tutoriales, guías y experiencias prácticas orientadas especialmente a quienes están empezando, así como a estudiantes y usuarios que buscan aprovechar mejor el software y las herramientas de productividad.
 
-Me interesa especialmente experimentar con herramientas, documentar lo que aprendo y convertir ese conocimiento en recursos que otras personas puedan aprovechar.
+También experimento con nuevas tecnologías y desarrollo proyectos propios, utilizando herramientas de IA como apoyo para investigar, crear y resolver problemas.
 
-<br/>
+## Herramientas que utilizo
 
-## Proyectos destacados
+**Inteligencia artificial e investigación**
 
-| Proyecto | Descripción | Stack | Enlace |
-|:--|:--|:--|:--|
-| **Carreras Tech Misiones** | Catálogo independiente de propuestas de formación tecnológica en Misiones, con búsqueda, filtros y una experiencia adaptable a distintos dispositivos. | Astro · JavaScript · CSS · Vercel | [Repositorio](https://github.com/simondiaz-marketing/carreras-tech-misiones) · [Demo](https://carreras-tech-misiones.vercel.app) |
-| **Guía MCP** | Material práctico para entender el Model Context Protocol y aprender a conectar herramientas y aplicaciones mediante servidores MCP. | HTML · CSS · JavaScript · MCP | [Repositorio](https://github.com/simondiaz-marketing/guia-mcp) |
-| **Guía Search Console** | Interfaz visual para conocer y configurar las herramientas de Google Search Console. | HTML · CSS · SEO | [Ver proyecto](https://simondiaz-marketing.github.io/guia-search-console/) |
-| **Jugar la Partida** | Experiencia interactiva de ajedrez con enfoque educativo. | HTML · CSS · JavaScript | [Probar demo](https://jugar-la-partida-tic.vercel.app) |
+![ChatGPT](https://img.shields.io/badge/ChatGPT-111721?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-111721?style=for-the-badge&logo=googlegemini&logoColor=8E75FF)
+![Claude](https://img.shields.io/badge/Claude-111721?style=for-the-badge&logo=claude&logoColor=D97757)
+![YouMind](https://img.shields.io/badge/YouMind-111721?style=for-the-badge&logoColor=white)
+![NotebookLM](https://img.shields.io/badge/NotebookLM-111721?style=for-the-badge&logo=googlegemini&logoColor=8E75FF)
 
-Además, podés explorar la [landing de YouMind](https://github.com/simondiaz-marketing/landing-youmind) y el resto de mis [repositorios públicos](https://github.com/simondiaz-marketing?tab=repositories).
+**Creación y edición de contenido**
 
-<br/>
+![OBS Studio](https://img.shields.io/badge/OBS_Studio-111721?style=for-the-badge&logo=obsstudio&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-111721?style=for-the-badge&logo=capcut&logoColor=white)
+![Edits](https://img.shields.io/badge/Edits-111721?style=for-the-badge&logo=instagram&logoColor=white)
+![Adobe Podcast](https://img.shields.io/badge/Adobe_Podcast-111721?style=for-the-badge&logo=adobe&logoColor=FF0000)
 
-## Áreas de exploración
+**Canales, diseño y productividad**
 
-- **Inteligencia artificial:** modelos generativos, asistentes y agentes.
-- **MCP e integraciones:** servidores personalizados y conexión de herramientas externas.
-- **Marketing digital:** estrategia de contenidos, redes sociales y comunicación.
-- **Automatización:** flujos de trabajo e integración de aplicaciones.
-- **Tecnología educativa:** recursos digitales y experiencias interactivas para aprender.
+![YouTube Studio](https://img.shields.io/badge/YouTube_Studio-111721?style=for-the-badge&logo=youtube&logoColor=FF0033)
+![vidIQ](https://img.shields.io/badge/vidIQ-111721?style=for-the-badge&logo=youtube&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-111721?style=for-the-badge&logo=canva&logoColor=00C4CC)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-111721?style=for-the-badge&logo=google&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-111721?style=for-the-badge&logo=microsoftoffice&logoColor=D83B01)
 
-<br/>
+**Desarrollo, despliegue e integraciones**
 
-## Stack y herramientas
+![VS Code](https://img.shields.io/badge/VS_Code-111721?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![OpenCode](https://img.shields.io/badge/OpenCode-111721?style=for-the-badge&logoColor=white)
+![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-111721?style=for-the-badge&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111721?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111721?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111721?style=for-the-badge&logo=github&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111721?style=for-the-badge&logoColor=white)
+![Composio](https://img.shields.io/badge/Composio-111721?style=for-the-badge&logoColor=white)
+![Make](https://img.shields.io/badge/Make-111721?style=for-the-badge&logo=make&logoColor=6D28D6)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,astro,git,github,vscode,vercel,railway&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Astro, Git, GitHub, VS Code, Vercel y Railway" />
-</p>
+## Repositorios destacados
 
-**IA e integraciones**
+Una selección de guías, recursos educativos y proyectos personales. Algunos repositorios complementan tutoriales publicados en mi canal de YouTube.
 
-![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-6D28D9?style=flat-square)
-![Composio](https://img.shields.io/badge/Composio-Integraciones-6D28D9?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![YouMind](https://img.shields.io/badge/YouMind-AI-6D28D9?style=flat-square)
+### [Carreras Tech Misiones](https://github.com/simondiaz-marketing/carreras-tech-misiones)
 
-**Creación y productividad**
+Directorio digital independiente de propuestas de formación vinculadas con tecnología en la provincia de Misiones.
 
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
+[Visitar el sitio](https://carreras-tech-misiones.vercel.app/)
 
-<br/>
+### [Guía de Google Search Console](https://github.com/simondiaz-marketing/guia-search-console)
 
-## En este momento
+Recurso práctico que acompaña un tutorial de YouTube y reúne material para aprender a utilizar Google Search Console.
 
-- Mejorando y ampliando **Carreras Tech Misiones**.
-- Experimentando con servidores MCP y conexiones entre herramientas de IA.
-- Creando contenido educativo sobre tecnología, IA y herramientas digitales.
-- Compartiendo recursos para aprender Git y GitHub.
+### [Guía de MCP](https://github.com/simondiaz-marketing/guia-mcp)
 
-<br/>
+Material complementario sobre Model Context Protocol (MCP), conexiones entre herramientas y aplicaciones de inteligencia artificial.
 
-## Contacto
+### [Git y GitHub para principiantes](https://github.com/simondiaz-marketing/git-y-github-para-principiantes)
 
-[![Email](https://img.shields.io/badge/Email-hola@simondiaz.ar-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hola@simondiaz.ar)
-[![YouTube](https://img.shields.io/badge/YouTube-Canal-FF0033?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@simondiaz.marketingdigital)
-[![Instagram](https://img.shields.io/badge/Instagram-Seguime-C13584?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/simondiaz.marketingdigital)
+Guía introductoria para comprender Git, GitHub y el trabajo con repositorios.
+
+### [Sistemas Operativos](https://github.com/simondiaz-marketing/Sistemas-Operativos)
+
+Producción académica realizada durante el cursado de la materia Sistemas Operativos. El repositorio se mantiene privado.
+
+### [simondiaz.vercel.app](https://simondiaz.vercel.app/)
+
+Proyecto web trabajado durante el cursado 2026. El sitio permite conocer el resultado; el código fuente se mantiene privado por motivos de privacidad y seguridad.
+
+---
+
+## Contenido y contacto
+
+- **YouTube:** [@simondiaz.marketingdigital](https://youtube.com/@simondiaz.marketingdigital) — tutoriales sobre IA, tecnología y herramientas digitales.
+- **Instagram:** [@simondiaz.marketing](https://instagram.com/simondiaz.marketing) — contenido sobre marketing digital, tecnología y recursos.
+- **Portfolio:** [simondiaz-marketing.vercel.app](https://simondiaz-marketing.vercel.app/)
+- **Email:** [simondiaz.contacto@gmail.com](mailto:simondiaz.contacto@gmail.com)
 
 <div align="center">
 
-<br/>
-
-<sub>Aprender, experimentar y construir.</sub>
+<sub>Aprender, experimentar y compartir.</sub>
 
 </div>
