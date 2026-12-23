@@ -96,11 +96,11 @@ Guía introductoria para comprender Git, GitHub y el trabajo con repositorios.
 
 ### [Sistemas Operativos](https://github.com/simondiaz-marketing/Sistemas-Operativos)
 
-Producción académica realizada durante el cursado de la materia Sistemas Operativos. El repositorio se mantiene privado.
+Producción académica realizada durante el cursado de la materia Sistemas Operativos.
 
 ### [simondiaz.vercel.app](https://simondiaz.vercel.app/)
 
-Proyecto web trabajado durante el cursado 2026. El sitio permite conocer el resultado; el código fuente se mantiene privado por motivos de privacidad y seguridad.
+Proyecto web trabajado durante el cursado 2026. El sitio permite conocer el resultado, es un portafolio educativo que registra el trayecto progresivo de la carrera.
 
 ---
 
