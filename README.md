@@ -64,6 +64,18 @@ También experimento con nuevas tecnologías y desarrollo proyectos propios, uti
 
 Una selección de guías, recursos educativos y proyectos personales. Algunos repositorios complementan tutoriales publicados en mi canal de YouTube.
 
+### Aplicaciones de escritorio
+
+Desarrollo de herramientas propias para trabajar con archivos multimedia. Ambas aplicaciones siguen una línea similar: interfaz gráfica con Python y Tkinter, procesamiento local y distribución mediante instaladores para Windows.
+
+#### [Descargador de video](https://github.com/simondiaz-marketing/descargador-video)
+
+Aplicación de escritorio para descargar video o audio desde YouTube y otros sitios compatibles con yt-dlp. Incluye cola de descargas, historial, opciones de formato y subtítulos, además de un instalador para Windows.
+
+#### [Convertidor de video a MP4](https://github.com/simondiaz-marketing/convertir-webm-a-mp4)
+
+Herramienta para convertir archivos de video a MP4 mediante FFmpeg. Permite agregar archivos mediante arrastrar y soltar, gestionar una cola de conversión y elegir la carpeta de destino.
+
 ### [Carreras Tech Misiones](https://github.com/simondiaz-marketing/carreras-tech-misiones)
 
 Directorio digital independiente de propuestas de formación vinculadas con tecnología en la provincia de Misiones.
